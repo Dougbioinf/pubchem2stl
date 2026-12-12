@@ -1,6 +1,6 @@
 {
   "name": "molecula_print3d",
-  "description": "Ferramenta científica para obtenção de moléculas pelo PubChem, visualização em Ball-and-Stick ou Superfície Contínua e exportação de modelos STL para impressão 3D.",
+  "description": "Ferramenta científica para obtenção de moléculas pelo PubChem e exportação de modelos STL para impressão 3D.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }
